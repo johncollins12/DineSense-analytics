@@ -1,0 +1,32 @@
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Restricted datasets
+data/
+*.csv
+*.json
+*.tar
+*.tar.gz
+*.zip
+
+# Trained models
+models/
+*.pkl
+*.joblib
+
+# Sensitive configuration
+.env
+.streamlit/secrets.toml
+
+# Restricted analytical outputs
+reports/results/
+reports/figures/
+notebooks/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+__MACOSX/
