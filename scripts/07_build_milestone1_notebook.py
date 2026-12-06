@@ -44,7 +44,7 @@ Data Acquisition, Preparation and Exploration
 
 **Course:** DSC8203 - Data Science Lifecycle
 
-**Programme:** MSc Data Science and Analytics
+**Programme:** Master of Science in Data Science (MSDS)
 
 **Institution:** Uganda Christian University
 
@@ -75,12 +75,110 @@ and Canada represented in the Yelp Academic Dataset.
 The findings are not assumed to generalise
 automatically to Uganda or other countries.
 
-### Stakeholder
+### Project selection and justification
 
-Restaurant operations management.
+The restaurant sector was selected because customer
+ratings and textual reviews provide complementary
+evidence about service quality and customer experience.
 
-A named stakeholder organisation must be confirmed
-before final submission.
+Aggregate ratings alone may conceal deteriorating
+performance, inconsistent experiences and emerging
+customer dissatisfaction.
+
+Unlike a purely descriptive analysis of historical
+ratings, this project investigates whether information
+available before a subsequent review can support an
+early warning of elevated negative-review risk.
+
+The availability of timestamped structured ratings
+and related textual feedback makes the problem
+suitable for statistical modelling, machine learning,
+natural language processing and decision support
+within the CRISP-DM framework.
+
+### Named stakeholder and business context
+
+The intended stakeholder for DineSense Analytics
+is the restaurant operations and customer experience
+management team of Cafe Javas Ltd (CJ's), Uganda.
+
+The project investigates how historical customer
+ratings and textual feedback can support the early
+identification of elevated negative-review risk.
+
+The proposed decision-support system aims to assist
+restaurant managers in prioritising investigations,
+identifying recurring customer concerns and making
+evidence-informed operational decisions.
+
+The research uses secondary data obtained from the
+Yelp Academic Dataset rather than proprietary
+Cafe Javas customer records.
+
+Consequently, Cafe Javas is identified as an intended
+beneficiary and illustrative application context,
+not a commissioning organisation or participating
+research partner.
+
+Local data collection, calibration and prospective
+validation would be necessary before operational
+deployment within Cafe Javas or other Ugandan
+restaurants.
+
+### Sustainable Development Goal alignment
+
+The project aligns with Sustainable Development
+Goal 8: Decent Work and Economic Growth.
+
+Target 8.2 emphasises productivity through
+technological advancement and innovation, while
+Target 8.3 supports productive enterprise activities,
+entrepreneurship and innovation [1].
+
+DineSense Analytics demonstrates how predictive
+analytics could support more informed allocation
+of managerial attention and service improvement
+resources within restaurant operations.
+
+This represents potential alignment with SDG 8,
+rather than demonstrated achievement of national
+productivity or employment outcomes.
+
+### Uganda National Development Plan alignment
+
+Uganda's Fourth National Development Plan
+(NDP IV), covering FY2025/26 to FY2029/30,
+emphasises private-sector development, productivity,
+innovation and digital transformation [2].
+
+The project aligns particularly with the
+Private Sector Development Programme through
+its demonstration of data-driven business
+decision support.
+
+It also illustrates the potential application
+of digital technologies to operational efficiency
+within the hospitality sector.
+
+These connections represent policy relevance
+rather than evidence of realised economic impact.
+
+The prototype has not been validated using
+Ugandan restaurant data.
+
+### Policy references
+
+[1] United Nations, "Goal 8: Decent Work and
+Economic Growth." [Online]. Available:
+https://sdgs.un.org/goals/goal8.
+Accessed: Dec. 6, 2026.
+
+[2] National Planning Authority, Uganda,
+Fourth National Development Plan (NDP IV),
+FY2025/26-FY2029/30, 2025, ch. 10.
+[Online]. Available:
+https://www.npa.go.ug/wp-content/uploads/2025/06/Fourth-National-Development-Plan-NDPIV-1.pdf.
+Accessed: Dec. 6, 2026.
 
 ### Research objectives
 
@@ -551,8 +649,6 @@ inference, diagnostic testing and sensitivity analysis.
 
 ### Outstanding documentation
 
-- Confirm named stakeholder.
-- Verify SDG and Uganda NDP alignment.
 - Resolve dataset redistribution permissions.
 - Complete IEEE references.
 - Apply official access-number filenames.

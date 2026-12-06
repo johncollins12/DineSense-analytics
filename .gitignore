@@ -30,3 +30,9 @@ notebooks/
 .DS_Store
 Thumbs.db
 __MACOSX/
+
+# Local examination submission artifacts
+reports/*.docx
+reports/*.pdf
+presentation/
+docs/dataset_checksum.txt
