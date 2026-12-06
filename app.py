@@ -382,7 +382,7 @@ with st.sidebar:
 
     st.divider()
 
-    st.subheader("Deployment information")
+    st.subheader("System information")
 
     st.write(
         "**Model:** Enhanced logistic regression"
@@ -398,9 +398,6 @@ with st.sidebar:
         f"{model['minimum_prior_reviews']} reviews"
     )
 
-    st.info(
-        "Research prototype — human review required."
-    )
 
     st.caption(
         "DSC8203 | Data Science Lifecycle"
@@ -1749,8 +1746,7 @@ st.markdown(
         DSC8203 Data Science Lifecycle |
         Uganda Christian University
         <br>
-        Academic research prototype —
-        not an autonomous management decision system.
+        Predictive Analytics | Customer Experience Intelligence
     </div>
     """,
 
