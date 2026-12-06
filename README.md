@@ -8,6 +8,10 @@
 **Semester:** Advent 2026  
 **Research methodology:** CRISP-DM
 
+**Group members:**
+- WESONGA JOHN COLLINS
+- OJORU LINDWAY SCOVIA
+
 ## 1. Project overview
 
 DineSense Analytics is an academic decision-support prototype that estimates the probability of a subsequent negative restaurant review using historical rating patterns. It combines statistical modelling, machine learning, exploratory natural language processing and an interactive Streamlit dashboard.
